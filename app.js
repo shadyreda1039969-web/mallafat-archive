@@ -48,7 +48,8 @@
       '<h3 class="card-title"><a href="' + base + '/case/' + esc(c.slug) + '/">' + esc(c.title) + '</a></h3>' +
       '<p class="card-summary">' + esc(c.summary) + '</p>' +
       '<div class="card-foot"><span class="card-country">' + esc(c.country) + '</span>' +
-      (amount ? '<span class="card-amount">' + esc(amount) + '</span>' : '') + '</div>' +
+      (amount ? '<span class="card-figure"><span class="card-amount">' + esc(amount) + '</span>' +
+        '<span class="card-amount-note">' + esc(c.amountLabel || '') + '</span></span>' : '') + '</div>' +
       '</article>';
   }
 
