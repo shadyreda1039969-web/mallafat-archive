@@ -24,7 +24,7 @@
 
 **أشتغل بـ:** JavaScript · Node.js · SQLite · HTML/CSS
 
-**مشروعي الحالي:** [ملفات — أرشيف القضايا](https://github.com/<username>/mallafat-archive)
+**مشروعي الحالي:** [ملفات — أرشيف القضايا](https://github.com/shadyreda1039969-web/mallafat-archive)
 أرشيف قابل للبحث لقضايا حقيقية، بمصادر لكل رقم. Node.js + SQLite، صفر مكتبات خارجية، ومنشور على GitHub Pages.
 
 بشتغل كمان على محتوى يوتيوب (قناة ملفات) — بحث وكتابة ومونتاج.

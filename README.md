@@ -23,7 +23,7 @@
 محتاج Node.js 22.5 أو أحدث (فيه SQLite مدمج).
 
 ```bash
-git clone <repo-url> mallafat-archive
+git clone https://github.com/shadyreda1039969-web/mallafat-archive
 cd mallafat-archive
 npm start          # http://localhost:3000
 ```
