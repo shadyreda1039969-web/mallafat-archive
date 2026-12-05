@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ملفات — أرشيف القضايا | المشروع وخريطة التعلّم</title>
+<style>
+  @page { size: A4; margin: 16mm 14mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; color: #1a1a20; background: #fff;
+    font-family: "Noto Kufi Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+    font-size: 11.5pt; line-height: 1.75;
+  }
+  h1 { font-size: 24pt; margin: 0 0 .3rem; line-height: 1.3; }
+  h2 { font-size: 14pt; margin: 1.6rem 0 .5rem; color: #8a5f10; border-bottom: 1px solid #e6dcc6; padding-bottom: .25rem; }
+  h3 { font-size: 12pt; margin: 1.1rem 0 .3rem; }
+  p { margin: 0 0 .6rem; }
+  ul, ol { margin: 0 0 .7rem; padding-inline-start: 1.3rem; }
+  li { margin-bottom: .25rem; }
+  code, pre { font-family: "DejaVu Sans Mono", monospace; font-size: 9.5pt; direction: ltr; }
+  pre { background: #f5f3ee; border: 1px solid #e6dcc6; border-radius: 6px; padding: .6rem .8rem; text-align: left; white-space: pre-wrap; }
+  .cover { padding-top: 4mm; }
+  .kicker { color: #8a5f10; font-weight: 700; letter-spacing: .03em; font-size: 10pt; }
+  .sub { color: #5a5a66; font-size: 12pt; margin-bottom: 2rem; }
+  .shot { width: 100%; max-height: 108mm; object-fit: cover; object-position: top center;
+    border: 1px solid #ddd6c6; border-radius: 6px; margin: .5rem 0 1rem; display: block; }
+  .shot.tall { max-height: 128mm; }
+  .shot.short { max-height: 68mm; }
+  .cap { font-size: 9pt; color: #6b6b76; margin: .15rem 0 1rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 10pt; margin-bottom: .8rem; }
+  th, td { border: 1px solid #e2ddcf; padding: .35rem .5rem; text-align: right; }
+  th { background: #f7f4ec; }
+  .page-break { page-break-before: always; }
+  .box { background: #fbf8f1; border-inline-start: 4px solid #d9a13b; padding: .6rem .9rem; border-radius: 4px; margin: .8rem 0; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .small { font-size: 9.5pt; color: #6b6b76; }
+  .week { margin-bottom: .55rem; }
+  .week b { color: #1a1a20; }
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <div class="kicker">ملفات — أرشيف القضايا</div>
+  <h1>أول مشروع Full Stack ليك</h1>
+  <p class="sub">المشروع مبني وشغال، وخريطة التعلّم اللي هتعيد بناءه بإيدك في 8 أسابيع.</p>
+  <img class="shot" src="screenshots/home.png" alt="الصفحة الرئيسية للأرشيف">
+  <p class="cap">الصفحة الرئيسية: بحث، تصفية بالنوع، و8 قضايا موثّقة.</p>
+  <div class="box">
+    <p><b>الخلاصة:</b> الموقع أرشيف قابل للبحث لقضايا حقيقية، فيه قاعدة بيانات وواجهة API وصفحات عربية، ومنشور كنسخة ثابتة على GitHub Pages. الكود كله في ريبو واحد على GitHub، ومعاه اختبارات وشرح.</p>
+  </div>
+</section>
+
+<section class="page-break">
+  <h2>إيه اللي اتبني بالظبط</h2>
+  <ul>
+    <li><b>سيرفر Node.js</b> من غير أي مكتبة خارجية — لا Express ولا أي حاجة في <code>node_modules</code>.</li>
+    <li><b>قاعدة بيانات SQLite</b> فيها جدول القضايا، مع فهارس على النوع والسنة.</li>
+    <li><b>API كامل:</b> بحث، تصفية، ترتيب، إحصائيات، إضافة قضية محمية بتوكن، وحذف.</li>
+    <li><b>صفحات عربية RTL:</b> الرئيسية، صفحة لكل قضية، صفحة عن الأرشيف، وصفحة إضافة قضية.</li>
+    <li><b>نسخة ثابتة</b> بتتولد من نفس الكود، والبحث شغال فيها من غير سيرفر.</li>
+    <li><b>8 اختبارات آلية</b> على الـ API.</li>
+    <li><b>8 قضايا موثّقة</b> — كل قضية فيها ملخص، أرقام، تسلسل زمني، ومصدر مكتوب.</li>
+  </ul>
+  <img class="shot tall" src="screenshots/case.png" alt="صفحة قضية">
+  <p class="cap">صفحة القضية: الملف باختصار، القصة، التسلسل الزمني، والمصادر.</p>
+</section>
+
+<section class="page-break">
+  <h2>إزاي تشغّله على جهازك</h2>
+  <p>محتاج Node.js 22.5 أو أحدث (فيه SQLite مدمج). مفيش <code>npm install</code> ومفيش build.</p>
+  <pre>git clone https://github.com/&lt;username&gt;/mallafat-archive
+cd mallafat-archive
+npm start        # http://localhost:3000
+npm test         # 8 API tests
+npm run build    # static export -> dist/</pre>
+  <p class="small">أول تشغيل بيعمل قاعدة البيانات ويزرعها من <code>data/seed.json</code>. لو مسحت الملف، بيتولد من جديد.</p>
+
+  <h3>الـ API</h3>
+  <table>
+    <tr><th>Method</th><th>Path</th><th>الوظيفة</th></tr>
+    <tr><td>GET</td><td>/api/health</td><td>فحص إن السيرفر شغال</td></tr>
+    <tr><td>GET</td><td>/api/stats</td><td>عدد القضايا وإجمالي الخسائر</td></tr>
+    <tr><td>GET</td><td>/api/cases?q=&amp;category=&amp;sort=</td><td>بحث وتصفية</td></tr>
+    <tr><td>GET</td><td>/api/cases/:slug</td><td>قضية واحدة</td></tr>
+    <tr><td>POST</td><td>/api/cases</td><td>إضافة (توكن مطلوب)</td></tr>
+    <tr><td>DELETE</td><td>/api/cases/:slug</td><td>حذف (توكن مطلوب)</td></tr>
+  </table>
+
+  <h3>هيكل المشروع</h3>
+  <pre>server.js        السيرفر: صفحات + API + ملفات ثابتة
+lib/db.js        كل حاجة عن SQLite
+lib/views.js     كل صفحات HTML
+public/          CSS و JS
+data/seed.json   بيانات القضايا
+build.js         تصدير نسخة ثابتة
+test/            الاختبارات</pre>
+  <p class="small">أهم مبدأ في التقسيم: <code>db.js</code> مش عارف حاجة عن HTML، و<code>views.js</code> مش عارف حاجة عن SQL. عشان كده نفس صفحات العرض بتشتغل في السيرفر وفي النسخة الثابتة.</p>
+</section>
+
+<section class="page-break">
+  <h2>خريطة التعلّم: 8 أسابيع</h2>
+  <p>ساعة في اليوم، 5 أيام في الأسبوع، كلها مصادر مجانية. كل أسبوع فيه شغل عملي على نفس المشروع، وآخره علامة واضحة إنك خلصت.</p>
+
+  <div class="week"><b>الأسبوع 1 — HTML و CSS.</b> MDN عربي + كورس الزيرو. الشغل: أعد بناء صفحة قضية واحدة بإيدك من غير نسخ.</div>
+  <div class="week"><b>الأسبوع 2 — JavaScript والـ DOM.</b> javascript.info. الشغل: امسح <code>app.js</code> واكتبه من جديد — البحث والتصفية من غير reload.</div>
+  <div class="week"><b>الأسبوع 3 — Git و GitHub.</b> Pro Git (فصول 1–3) + GitHub Skills. الشغل: commits حقيقية، branch وmerge، والريبو مرفوع.</div>
+  <div class="week"><b>الأسبوع 4 — Node و REST.</b> Node docs + MDN HTTP. الشغل: افهم كل مسار وضيف مسار جديد بنفسك.</div>
+  <div class="week"><b>الأسبوع 5 — SQL و SQLite.</b> SQLBolt كامل. الشغل: استعلامات جديدة، وجدول <code>tags</code> وعلاقته بالقضايا.</div>
+  <div class="week"><b>الأسبوع 6 — النشر.</b> build وGitHub Pages. الشغل: لينك حقيقي في بايو القناة ووصف الحلقات.</div>
+  <div class="week"><b>الأسبوع 7 — مشروع تاني من الصفر.</b> حاجة صغيرة تنفعك (حاسبة شحنات، صفحة تحويل عملات). من غير مساعدة في الكود.</div>
+  <div class="week"><b>الأسبوع 8 — الملف الشخصي والشغل الحر.</b> README للبروفايل، وتحديث خمسات ومستقل بخدمة «موقع/أداة ويب».</div>
+
+  <h3>4 قواعد بتفرق</h3>
+  <ol>
+    <li>اكتب بإيدك. الكود المنسوخ مش بيتعلّم.</li>
+    <li>مشروع واحد أحسن من 10 كورسات.</li>
+    <li>استخدم الذكاء الاصطناعي تسأل، مش تكتب: «ليه الكود ده شغال كده؟».</li>
+    <li>المشروع مش لازم يخلص — كل أسبوع بيسيب حاجة شغالة.</li>
+  </ol>
+  <p class="small">الخريطة كاملة باللينكات في ملف <code>docs/learning-path.md</code> جوّه الريبو.</p>
+</section>
+
+<section class="page-break">
+  <h2>النشر على GitHub Pages</h2>
+  <pre>BASE_PATH=/mallafat-archive node build.js     # بيطلع dist/
+# ارفع dist على فرع gh-pages، أو فعّل Pages من الفرع main والمجلد /dist</pre>
+  <p>الصفحة بتبقى على <code>https://&lt;username&gt;.github.io/mallafat-archive/</code>. كل صفحات القضايا HTML كامل، فبتشتغل ومقروءة حتى لو الجافاسكريبت متقفل.</p>
+  <img class="shot short" src="screenshots/static-filter.png" alt="النسخة الثابتة بعد التصفية">
+  <p class="cap">النسخة الثابتة بعد تصفية «ألغاز» — البحث شغال من غير سيرفر.</p>
+
+  <h2>الخطوة اللي بعدها</h2>
+  <ul>
+    <li>اربط حساب GitHub عشان الريبو يترفع واللينك الحقيقي يشتغل.</li>
+    <li>أول commit بإيدك: عدّل قضية واحدة في <code>data/seed.json</code> واعمل commit — ده أول درس في Git.</li>
+    <li>ضيف حلقة يوتيوب لكل قضية (خانة <code>videoUrl</code> موجودة في قاعدة البيانات وجاهزة).</li>
+  </ul>
+  <div class="box">
+    <p><b>ملاحظة عن البيانات:</b> الأرقام في القضايا كلها من المصادر المكتوبة في كل صفحة، ولو الرقم تقديري مكتوب إنه تقدير. أي قضية جديدة بتضاف من صفحة <code>/admin</code> بتحتاج توكن الإدارة، وبيتحفظ معاها مصدرها.</p>
+  </div>
+</section>
+
+</body>
+</html>
