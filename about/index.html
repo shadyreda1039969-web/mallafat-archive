@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عن الأرشيف — ملفات</title>
+<meta name="description" content="إزاي بيتبني أرشيف ملفات: بيانات في SQLite، صفحات متولدة، ومصادر لكل رقم.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="عن الأرشيف — ملفات">
+<meta property="og:description" content="إزاي بيتبني أرشيف ملفات: بيانات في SQLite، صفحات متولدة، ومصادر لكل رقم.">
+<meta property="og:site_name" content="ملفات — أرشيف القضايا">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b0b0f'/><path d='M18 20h28M18 32h20M18 44h24' stroke='%23d9a13b' stroke-width='4' stroke-linecap='round'/></svg>">
+<meta name="app-base" content="/mallafat-archive">
+<meta name="app-api" content="server">
+<link rel="stylesheet" href="/mallafat-archive/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/mallafat-archive/">
+      <span class="brand-mark">ملفات</span>
+      <span class="brand-sub">أرشيف القضايا</span>
+    </a>
+    <nav class="nav">
+      <a href="/mallafat-archive/" class="">القضايا</a>
+      <a href="/mallafat-archive/about/" class="is-active">عن الأرشيف</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="wrap prose about">
+  <h1>عن الأرشيف</h1>
+  <p>ملفات قناة بتتحكي قصص حقيقية بالعربي المصري. الصفحة دي أرشيف مكتوب للحلقات: كل قضية ليها صفحة فيها ملخص، أرقام، تسلسل زمني، ومصادر تقدر ترجع لها.</p>
+  <p>الفايدة إن الحلقة بتخلص وبتغيب، لكن الصفحة بتفضل موجودة وقابلة للبحث، وكل رقم فيها ليه مصدر. ولو لقيت غلط أو عندك مصدر أحسن، ابعتلنا.</p>
+  <h2>إزاي بيتبني الأرشيف</h2>
+  <ul>
+    <li>القضايا محفوظة في قاعدة بيانات SQLite، والواجهة بتقرأ منها عن طريق API بسيط.</li>
+    <li>كل صفحة قضية بتتولد من البيانات نفسها، فمفيش صفحات مكتوبة بإيد.</li>
+    <li>الأرقام بتتحدّث من المصادر المذكورة في كل قضية، ولو المصدر مش واضح بنكتب إنه تقدير.</li>
+  </ul>
+  <h2>الأرقام دلوقتي</h2>
+  <p>8 قضية موثّقة، بإجمالي خسائر 118 مليار دولار على فترة من 1959 لـ 2022.</p>
+  <p><a class="btn" href="/mallafat-archive/">اتصفح القضايا</a></p>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="footer-brand">ملفات</div>
+      <p class="muted">أرشيف قضايا حقيقية: احتيال مالي، جرائم، وألغاز. المشروع مبني بـ Node.js و SQLite من غير أي مكتبات خارجية.</p>
+    </div>
+    <div class="footer-links">
+      <a href="/mallafat-archive/about/">عن الأرشيف</a>
+      <a href="https://www.youtube.com/@mallafat_eg" rel="noopener">قناة ملفات على يوتيوب</a>
+    </div>
+  </div>
+</footer>
+<script src="/mallafat-archive/app.js" defer></script>
+</body>
+</html>

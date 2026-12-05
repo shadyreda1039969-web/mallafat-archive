@@ -1,0 +1,11 @@
+{
+  "cases": 8,
+  "totalAmountUsd": 118400000000,
+  "categories": {
+    "crime": 1,
+    "fraud": 6,
+    "mystery": 1
+  },
+  "firstYear": 1959,
+  "lastYear": 2022
+}
