@@ -1,0 +1,16 @@
+{
+  "name": "mallafat-archive",
+  "version": "1.0.0",
+  "description": "ملفات — أرشيف القضايا: موقع أرشيف قابل للبحث لقضايا الاحتيال المالي والجرائم والألغاز، مبني بـ Node.js و SQLite من غير أي مكتبات خارجية.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server.js",
+    "build": "node --disable-warning=ExperimentalWarning build.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "keywords": ["fullstack", "nodejs", "sqlite", "arabic", "true-crime"],
+  "author": "Shady Reda",
+  "license": "MIT",
+  "engines": { "node": ">=22.5.0" }
+}

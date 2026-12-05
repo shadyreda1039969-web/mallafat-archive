@@ -1,0 +1,6 @@
+node_modules/
+data/cases.db
+data/cases.db-journal
+dist/
+.env
+.DS_Store
