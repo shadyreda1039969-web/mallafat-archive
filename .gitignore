@@ -4,3 +4,5 @@ data/cases.db-journal
 dist/
 .env
 .DS_Store
+data/cases.db-shm
+data/cases.db-wal
